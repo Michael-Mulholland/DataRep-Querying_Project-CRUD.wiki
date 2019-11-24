@@ -10,4 +10,4 @@
 * [Home](https://github.com/G00362383/DataRep-Querying_Project/wiki/Home/_edit)
 * [Available Cars](https://github.com/G00362383/DataRep-Querying_Project/wiki/Available-Cars)
 * [New Car](https://github.com/G00362383/DataRep-Querying_Project/wiki/New-Car)
-* [Sold Cars](https://github.com/G00362383/G00362383/wiki/Tips)
+* [Sold Cars](https://github.com/G00362383/DataRep-Querying_Project/wiki/Sold-Cars)
