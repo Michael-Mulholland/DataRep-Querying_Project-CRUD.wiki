@@ -1,7 +1,7 @@
 <h1>About Page</h1>
 
 
-
+![](https://github.com/G00362383/DataRep-Querying_Project/blob/master/src/assets/images/about.JPG)
 
 
 ***
