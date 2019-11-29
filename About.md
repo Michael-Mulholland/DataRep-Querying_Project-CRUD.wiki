@@ -1,8 +1,8 @@
 <h1>About Page</h1>
 
+Brief description about the history of BMW.
 
 ![](https://github.com/G00362383/DataRep-Querying_Project/blob/master/src/assets/images/about.JPG)
-
 
 ***
 * [Home](https://github.com/G00362383/DataRep-Querying_Project/wiki)
