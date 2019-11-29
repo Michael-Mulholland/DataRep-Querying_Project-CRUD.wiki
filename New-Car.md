@@ -9,3 +9,6 @@
 * [New Car](https://github.com/G00362383/DataRep-Querying_Project/wiki/New-Car)
 * [Sold Cars](https://github.com/G00362383/DataRep-Querying_Project/wiki/Sold-Cars)
 * [Dropdown](https://github.com/G00362383/DataRep-Querying_Project/wiki/Dropdown)
+* [Search Model](https://github.com/G00362383/DataRep-Querying_Project/wiki/Search-Model)
+* [Edit Car Page](https://github.com/G00362383/DataRep-Querying_Project/wiki/Edit-Car-Page)
+* [About](https://github.com/G00362383/DataRep-Querying_Project/wiki/About)
