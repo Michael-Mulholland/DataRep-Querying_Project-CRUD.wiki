@@ -1,7 +1,7 @@
 <h1>Search Model</h1>
 
 
-
+![](https://github.com/G00362383/DataRep-Querying_Project/blob/master/src/assets/images/searchModel.JPG)
 
 
 ***
