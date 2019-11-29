@@ -1,6 +1,6 @@
 # **New Car Page**
 
-
+![](https://github.com/G00362383/DataRep-Querying_Project/blob/master/src/assets/images/newCar.JPG)
 
 
 ***
