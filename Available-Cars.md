@@ -1,7 +1,7 @@
 # **Available Cars Page**
 
 
-
+![](https://github.com/G00362383/DataRep-Querying_Project/blob/master/src/assets/images/availableCars.JPG)
 
 
 ***
