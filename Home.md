@@ -1,6 +1,8 @@
 # **Data Representation & Querying**
 ## **Welcome to the BMW Car Sales wiki**
 
+This is the home page of my project. 
+
 ![](https://github.com/G00362383/DataRep-Querying_Project/blob/master/src/assets/images/home.JPG)
 ***
 * [Home](https://github.com/G00362383/DataRep-Querying_Project/wiki)
