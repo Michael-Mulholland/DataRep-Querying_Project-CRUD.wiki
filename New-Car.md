@@ -1,7 +1,7 @@
 Here we can add a new car to the database and to make the car available to be sold.
 
- - below in the image, you will see the details that the user will be required to enter.
- - once the submit button is clicked, the new car will be entered to the database and it will be displayed in the Available Cars page 
+ - below in the image, you will see the details that the user will be required to enter
+ - once the submit button is clicked, the new car will be entered into database and it will be displayed in the Available Cars page 
 
 ![](https://github.com/G00362383/DataRep-Querying_Project/blob/master/src/assets/images/newCar.JPG)
 
