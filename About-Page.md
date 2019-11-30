@@ -9,4 +9,4 @@ Brief description about the history of BMW.
 * [Sold Cars](https://github.com/G00362383/DataRep-Querying_Project/wiki/Sold-Cars)
 * [Search Model](https://github.com/G00362383/DataRep-Querying_Project/wiki/Search-Model)
 * [Edit Car Page](https://github.com/G00362383/DataRep-Querying_Project/wiki/Edit-Car-Page)
-* [About](https://github.com/G00362383/DataRep-Querying_Project/wiki/About)
+* [About Page](https://github.com/G00362383/DataRep-Querying_Project/wiki/About-Page)
