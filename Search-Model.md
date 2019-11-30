@@ -5,7 +5,6 @@ This page allows the user to search for the Model of a car form the database and
 
 ![](https://github.com/G00362383/DataRep-Querying_Project/blob/master/src/assets/images/searchModel.JPG)
 
-
 ***
 * [Home](https://github.com/G00362383/DataRep-Querying_Project/wiki)
 * [Available Cars](https://github.com/G00362383/DataRep-Querying_Project/wiki/Available-Cars)
@@ -13,4 +12,4 @@ This page allows the user to search for the Model of a car form the database and
 * [Sold Cars](https://github.com/G00362383/DataRep-Querying_Project/wiki/Sold-Cars)
 * [Search Model](https://github.com/G00362383/DataRep-Querying_Project/wiki/Search-Model)
 * [Edit Car Page](https://github.com/G00362383/DataRep-Querying_Project/wiki/Edit-Car-Page)
-* [About](https://github.com/G00362383/DataRep-Querying_Project/wiki/About)
+* [About Page](https://github.com/G00362383/DataRep-Querying_Project/wiki/About-Page)
