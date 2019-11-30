@@ -1,8 +1,7 @@
-This page allows the user to the some car details.
+This page allows the user to edit some of the car details.
 
  - The input fields will display the current car data.
  - When you enter the new value and hit the submit button, the new details will be sent to the car database and overwrite the details of the selected car.
-
 
 ![](https://github.com/G00362383/DataRep-Querying_Project/blob/master/src/assets/images/editCarDetails.JPG)
 
