@@ -2,7 +2,7 @@ This page displays all the data about the cars for sale.
 
 An image of the car is followed by all the car details.
 Below the details are three buttons
--**Remove**: which deletes the car from the cars database.
+_**Remove**: which deletes the car from the cars database.
 
 **Sold**: which deletes the car from cars database and sends it to the sales database.
 **Edit**: allows the user to edit the mileage, price and to change the image of the car.
